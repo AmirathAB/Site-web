@@ -1,0 +1,51 @@
+/* src/styles/navbar.css */
+
+.navbar {
+    @apply bg-surface   shadow-lg;
+}
+
+.navbar-container {
+    @apply container mx-auto px-4 flex justify-between items-center py-4;
+}
+
+.navbar-logo {
+    @apply object-cover;
+}
+
+.navbar-links {
+    @apply hidden lg:flex space-x-8 ;
+}
+
+.navbar-link {
+    @apply text-white font-semibold;
+}
+
+.navbar-buttons {
+    @apply hidden lg:flex space-x-4;
+}
+
+.navbar-button {
+    @apply bg-green-600  hover:bg-green-500;
+}
+.navbar-button-1{
+    @apply border border-yellow text-white px-4 py-2 rounded font-semibold
+}
+.navbar-button-2{
+    @apply bg-yellow text-white px-4 py-2 rounded font-semibold
+}
+
+.navbar-hamburger {
+    @apply lg:hidden text-gray-800 focus:outline-none;
+}
+
+.navbar-mobile-menu {
+    @apply lg:hidden bg-white border-t border-gray-200 shadow-lg;
+}
+
+.navbar-mobile-link {
+    @apply block text-gray-800 hover:text-green-600;
+}
+
+.navbar-mobile-button {
+    @apply block w-full bg-green-600 text-white px-4 py-2 rounded hover:bg-green-500;
+}

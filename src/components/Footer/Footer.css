@@ -1,0 +1,94 @@
+/* Footer.css */
+
+/* Footer Section */
+.footer-section {
+    @apply bg-surface px-4 md:px-20 py-10;
+}
+
+/* Grid Layout */
+.footer-grid {
+    @apply grid grid-cols-12 gap-8;
+}
+
+/* Logo and Contact Information */
+.logo-contact {
+    @apply col-span-8 md:col-span-4;
+}
+
+.logo {
+    @apply h-[35px] md:h-[60px] w-[200px] md:w-[300px];
+}
+
+.contact-info {
+    @apply flex gap-2 mt-6;
+}
+
+.contact-info p {
+    @apply text-white;
+}
+
+.call-icon {
+    @apply object-cover;
+}
+
+/* Useful Links and Quick Links */
+.links-title {
+    @apply text-white text-lg font-semibold mb-4;
+}
+
+.links-list {
+    @apply space-y-2;
+}
+
+.links-list a {
+    @apply text-white hover:underline;
+}
+
+/* Download Section */
+.download-title {
+    @apply text-tYellow text-[20px] font-semibold;
+}
+
+.image-container {
+    @apply flex gap-4 mt-4;
+}
+
+.image-container img {
+    @apply w-full h-auto;
+}
+
+/* Divider */
+.divider {
+    @apply border border-skyBlue mt-10;
+}
+
+/* Social Media Icons */
+.social-icons {
+    @apply block md:flex justify-between mt-6;
+}
+
+.social-icons a {
+    @apply h-8 w-8 rounded-full flex items-center justify-center border;
+}
+
+.social-icons img {
+    @apply h-5 w-5;
+}
+
+/* Center Product Section */
+.center-product {
+    @apply  flex gap-2 items-center mt-4 md:mt-0;
+}
+
+.center-product h2 {
+    @apply text-white text-lg font-light;
+}
+
+/* Copyright Section */
+.copyright {
+    @apply text-white mt-4 md:mt-0;
+}
+
+.copyright span {
+    @apply font-bold;
+}

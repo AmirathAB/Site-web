@@ -1,0 +1,36 @@
+
+.services-section {
+    @apply bg-[#FEFCE6] py-10 px-10 lg:px-20;
+}
+
+.services-header {
+    @apply flex justify-center gap-2 mb-8;
+}
+
+.icon-circle {
+    @apply h-4 w-4 bg-tYellow rounded-full mt-5;
+}
+
+.heading {
+    @apply text-[36px] text-[#0F3538] font-bold;
+}
+
+.services-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8;
+}
+
+.service-card {
+    @apply bg-[#207179] pt-7 pb-6 rounded-xl flex flex-col items-center;
+}
+
+.service-icon {
+    @apply flex justify-center;
+}
+
+.service-icon img {
+    @apply w-16 h-16;
+}
+
+.service-description {
+    @apply mt-2 text-white text-center text-[20px];
+}

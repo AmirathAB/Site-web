@@ -1,0 +1,57 @@
+Structure du dossier
+Le num‚ro de s‚rie du volume est 18DC-63E1
+C:.
+|   App.css
+|   App.jsx
+|   index.css
+|   main.jsx
+|   structure.txt
+|   
++---components
+|   +---ContactUs
+|   |       ContactUs.jsx
+|   |       
+|   +---Footer
+|   |       Footer.css
+|   |       Footer.jsx
+|   |       
+|   +---Header
+|   |       Navbar.css
+|   |       Navbar.jsx
+|   |       
+|   +---HeroSection
+|   |       Hero.css
+|   |       Hero.jsx
+|   |       Slides.jsx
+|   |       
+|   +---Newsletter
+|   |       Newsletter.css
+|   |       Newsletter.jsx
+|   |       
+|   +---PrincipleSection
+|   |       Principle.css
+|   |       Principle.jsx
+|   |       
+|   +---Questions
+|   |       Questions.css
+|   |       Questions.jsx
+|   |       
+|   +---Services
+|   |       Services.css
+|   |       Services.jsx
+|   |       
+|   +---Slick
+|   |       Slick.css
+|   |       Slick.jsx
+|   |       
+|   \---Video
+|           VedioSection.jsx
+|           Video.css
+|           
+\---pages
+        CGU.jsx
+        CGV.jsx
+        Contact.jsx
+        Home.jsx
+        Politics.jsx
+        

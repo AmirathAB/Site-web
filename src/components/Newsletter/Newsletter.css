@@ -1,0 +1,65 @@
+/* Newsletter.css */
+
+.newsletter-section {
+    @apply bg-[#FEFCE6] py-10 px-4 md:px-20;
+}
+
+.newsletter-grid {
+    @apply grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-10;
+}
+
+.newsletter-left {
+    @apply md:col-span-5 mb-4 md:mb-0;
+}
+
+.newsletter-header {
+    @apply flex gap-2 items-center;
+}
+
+.circle-icon {
+    @apply h-4 w-4 rounded-full bg-tYellow;
+}
+
+.newsletter-title {
+    @apply text-[24px] md:text-[36px] text-[#0F3538] font-bold;
+}
+
+.newsletter-subtitle {
+    @apply text-[#858585] my-1;
+}
+
+.newsletter-image {
+    @apply w-full md:w-[402px] h-auto md:h-[226px] rounded-xl;
+}
+
+.newsletter-right {
+    @apply md:col-span-7;
+}
+
+.newsletter-form {
+    @apply border border-black rounded-xl p-4 mt-9; 
+}
+
+.newsletter-input {
+    @apply w-full h-[50px] md:h-[74px] border border-black rounded-xl p-4;
+    @apply focus:outline-none focus:border-tYellow focus:ring-2 focus:ring-tYellow;
+}
+
+.newsletter-button {
+    @apply text-[#0F3538] px-4 py-2 rounded bg-tYellow mt-4 transition-all duration-200 ease-in-out;
+    @apply hover:bg-[#f9e04b];
+}
+
+.error-message {
+    @apply text-red-500 mt-2;
+}
+
+.success-message {
+    @apply text-green-500 mt-2;
+}
+
+@media (max-width: 768px) {
+    .newsletter-button {
+        @apply w-full;
+    }
+}

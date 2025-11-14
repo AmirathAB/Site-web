@@ -1,0 +1,72 @@
+/* Container for the entire section */
+.questions-container {
+    @apply px-4 md:px-20 py-10;
+}
+
+/* Heading Section */
+.questions-heading-section {
+    @apply flex justify-center items-center gap-2 mb-8;
+}
+
+.questions-heading-circle {
+    @apply h-4 w-4 bg-tYellow rounded-full;
+}
+
+.questions-heading {
+    @apply text-2xl font-bold;
+}
+
+/* Grid Layout */
+.questions-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-8;
+}
+
+/* Questions list container */
+.questions-list {
+    @apply space-y-4;
+}
+
+/* Each question item */
+.question-item {
+    @apply cursor-pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 5px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Question text container */
+.question-text-container {
+    @apply flex justify-between items-center;
+}
+
+/* Question text */
+.question-text {
+    @apply text-skyBlue text-lg;
+    width: 100%;
+}
+
+/* Expanded text container */
+.question-more-text {
+    @apply mt-2 text-base text-gray-700;
+    display: block;
+    width: 100%;
+    white-space: pre-wrap; /* Preserve line breaks and whitespace */
+    line-height: 1.5;
+}
+
+/* Plus icon container */
+.icon-container {
+    @apply border border-[#207179] rounded h-6 w-6 flex items-center justify-center cursor-pointer;
+}
+
+/* Image container */
+.questions-image-container {
+    @apply flex justify-end items-center;
+}
+
+.questions-image {
+    @apply max-w-full h-auto rounded-md shadow-md;
+}

@@ -1,0 +1,40 @@
+/* Container for the entire section */
+.video-section {
+    padding-top: 1.5rem; /* pt-6 */
+    padding-bottom: 2.5rem; /* pb-10 */
+    background-color: #ffffff; /* bg-white */
+  }
+  
+  /* Container for the heading */
+  .video-header {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem; /* gap-2 */
+  }
+  
+  /* Yellow circle indicator */
+  .video-header .indicator {
+    height: 1rem; /* h-4 */
+    width: 1rem; /* w-4 */
+    background-color: #F5E008; /* bg-tYellow */
+    border-radius: 9999px; /* rounded-full */
+    @apply mt-2 md:mt-4
+  }
+  
+  /* Heading text */
+  .video-header h2 {
+    color: #0F3538; /* text-[#0F3538] */
+   @apply text-[20px] md:text-[36px] font-bold
+  }
+  
+  /* Container for the video */
+  .video-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 2.5rem; /* mt-10 */
+  }
+  
+  /* Video iframe */
+  .video-container iframe {
+    @apply w-full h-[200px] md:w-[450px] md:h-[250px] rounded-xl
+  }
